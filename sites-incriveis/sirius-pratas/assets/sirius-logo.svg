@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 62.433859" width="300" height="62.433861" role="img" aria-label="SIRIUS">
+  <title>SIRIUS</title>
+  <g fill="#000000">
+    <text x="150" y="44" text-anchor="middle"
+          font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+          font-size="40" font-weight="500"
+          textLength="248" lengthAdjust="spacing">SIRIUS</text>
+    <rect x="26" y="52" width="248" height="1.6" opacity="0.55"/>
+  </g>
+</svg>
